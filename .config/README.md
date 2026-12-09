@@ -15,11 +15,11 @@ VS CodeやLaTeXの設定ファイルが保管されています。
 ## texmf-local
 
 自作`sty`ファイルや`bib`ファイルを保管しています。
-Dev ContainerでDockerコンテナをビルドする際にインストールされます。
+Dev Containerの起動時に毎回コピーされ、`mktexlsr`でファイル名データベースが更新されます。
 
 ## .latexmkrc
 latexmkの設定ファイルです。
-Dockerコンテナビルド時にホームディレクトリに配置されます。
+Dev Containerの起動時に毎回`/root/.latexmkrc`へコピーされます。
 
 ## latexindent.yml
 

@@ -4,6 +4,7 @@
         "dockerfile": "Dockerfile",
         "context": ".."
     },
+    "postStartCommand": "sh .devcontainer/post-start.sh",
     "customizations": {
         "vscode": {
             "extensions": [
